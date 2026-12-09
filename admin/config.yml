@@ -2,7 +2,7 @@
 # Before going live, change "repo" below to your GitHub repository, e.g. aaranyacrafts/website
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/aaranyacrafts
+  repo: Aaranyacrafts/aaranyacraftsE/aaranyacrafts
   branch: main
   commit_messages:
     update: "Update {{collection}} “{{slug}}” from admin"
