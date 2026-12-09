@@ -1,0 +1,89 @@
+# Admin panel settings (Sveltia CMS, compatible with Decap CMS).
+# Before going live, change "repo" below to your GitHub repository, e.g. aaranyacrafts/website
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/aaranyacrafts
+  branch: main
+  commit_messages:
+    update: "Update {{collection}} “{{slug}}” from admin"
+    uploadMedia: "Upload “{{path}}” from admin"
+
+media_folder: images/products
+public_folder: /images/products
+
+site_url: https://aaranyacrafts.com
+display_url: https://aaranyacrafts.com
+logo_url: /images/brand/logo-mark.png
+
+collections:
+  - name: shop
+    label: Shop
+    files:
+      - name: products
+        label: Products and prices
+        file: data/products.json
+        format: json
+        fields:
+          - name: products
+            label: Products
+            label_singular: Product
+            widget: list
+            summary: "{{fields.name}} · ₹{{fields.price}}"
+            collapsed: true
+            fields:
+              - { name: name, label: Product name, widget: string }
+              - { name: id, label: "Web address name (lowercase, use hyphens, e.g. globe-mini). Do not change after launch", widget: string, pattern: ['^[a-z0-9-]+$', 'Use only small letters, numbers and hyphens'] }
+              - { name: code, label: Product code, widget: string, required: false }
+              - name: category
+                label: Category
+                widget: select
+                options:
+                  - { label: Terrariums, value: terrariums }
+                  - { label: Desk décor, value: desk-decor }
+                  - { label: Planters, value: planters }
+                  - { label: Preserved moss, value: preserved-moss }
+              - { name: price, label: "Price per piece in ₹ (the lowest price if there are options)", widget: number, value_type: int, min: 0 }
+              - { name: price_max, label: "Highest price in ₹ (only for a price range like 300 to 950; leave empty otherwise)", widget: number, value_type: int, required: false }
+              - name: options
+                label: "Options with their own price (e.g. With lamp / Without lamp, or sizes). Leave empty if there is only one price"
+                label_singular: Option
+                widget: list
+                required: false
+                summary: "{{fields.label}} · ₹{{fields.price}}"
+                fields:
+                  - { name: label, label: Option name, widget: string }
+                  - { name: price, label: Price in ₹, widget: number, value_type: int, min: 0 }
+              - { name: price_on_request, label: "Hide the price and show 'Price on request'", widget: boolean, default: false, required: false }
+              - { name: summary, label: Short description (one line on the product card), widget: string }
+              - { name: description, label: Full description, widget: text, required: false }
+              - { name: size, label: Size, widget: string, required: false }
+              - { name: details, label: Key features (one per line), widget: list, required: false }
+              - name: images
+                label: Photos (the first photo is the main one)
+                widget: list
+                field: { name: image, label: Photo, widget: image }
+              - { name: best_seller, label: Show as best seller on the home page, widget: boolean, default: false, required: false }
+              - { name: customisable, label: Can be customised, widget: boolean, default: true, required: false }
+              - { name: hidden, label: "Hide from website (sold out / paused)", widget: boolean, default: false, required: false }
+
+  - name: site
+    label: Contact & delivery details
+    files:
+      - name: settings
+        label: Contact & delivery details
+        file: data/settings.json
+        format: json
+        fields:
+          - { name: business_name, label: Business name, widget: string }
+          - { name: tagline, label: Tagline, widget: string }
+          - { name: whatsapp, label: "WhatsApp number with country code, digits only (e.g. 919825892724)", widget: string, pattern: ['^[0-9]{10,15}$', 'Digits only, with 91 in front'] }
+          - { name: phone_display, label: Phone number as shown on the site, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: city, label: City, widget: string }
+          - { name: address, label: Studio address / pickup line, widget: string }
+          - { name: instagram, label: Instagram link, widget: string }
+          - { name: facebook, label: Facebook link, widget: string }
+          - { name: founder, label: Founder, widget: string }
+          - { name: delivery_note, label: Delivery note (shown on every product), widget: text }
+          - { name: order_note, label: How ordering works (shown on every product), widget: text }
+          - { name: announcement, label: Top banner text (leave empty to hide), widget: string, required: false }
