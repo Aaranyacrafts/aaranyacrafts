@@ -2,7 +2,7 @@
 
 A fast, free-to-host showcase website for Aaranya Crafts. There is no shop software, no payment gateway and no database. Every product has an **Order on WhatsApp** button that opens WhatsApp (98258 92724) with the product name, the chosen option and the single-piece price already typed in.
 
-## What is in this folder
+## What is in this folder 
 
 | Path | What it is |
 |---|---|
