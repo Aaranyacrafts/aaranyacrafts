@@ -5,8 +5,8 @@
       "id": "bottle-terrarium",
       "code": "20",
       "category": "terrariums",
-      "price": 650,
-      "price_max": null,
+      "price": 750,
+      "price_max": 1200,
       "options": [
         {
           "label": "Without wooden lamp",
@@ -28,8 +28,8 @@
         "Great for gifting and desks"
       ],
       "images": [
-        "/images/products/bottle-terrarium-2.jpg",
-        "/images/products/bottle-terrarium-1.jpg"
+        "/images/products/bottle-terrarium-1.jpg",
+        "/images/products/bottle-terrarium-2.jpg"
       ],
       "best_seller": true,
       "customisable": true,
