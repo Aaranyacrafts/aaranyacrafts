@@ -36,6 +36,37 @@
       "hidden": false
     },
     {
+      "name": "Aaranya Regular Bottle Terrarium",
+      "id": "bottle-terrarium",
+      "code": "20",
+      "category": "terrariums",
+      "price": 1200,
+      "price_max": 1200,
+      "options": [
+        {
+          "label": "With wooden LED lamp",
+          "price": 1200
+        }
+      ],
+      "price_on_request": false,
+      "summary": "Our best seller: a layered closed bottle terrarium, about 6 to 7 inches tall.",
+      "description": "A beautifully layered bottle terrarium that brings a fresh mini forest to your desk. Sand, pebbles, moss and live greenery sit in a clear glass bottle, and the optional wooden LED lamp adds a warm glow in the evening. A closed, self-sustaining ecosystem that needs very little care.",
+      "size": "About 6 to 7 inches tall",
+      "details": [
+        "Closed, self-sustaining terrarium",
+        "Live plants, moss and layered substrate",
+        "Optional wooden LED lamp stand",
+        "Great for gifting and desks"
+      ],
+      "images": [
+        "/images/products/bottle-terrarium-2.jpg",
+        "/images/products/bottle-terrarium-1.jpg"
+      ],
+      "best_seller": true,
+      "customisable": true,
+      "hidden": false
+    },
+    {
       "name": "Aaranya Premium Living Capsule",
       "id": "premium-living-capsule",
       "code": "06",
