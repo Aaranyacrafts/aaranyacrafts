@@ -36,41 +36,6 @@
       "hidden": false
     },
     {
-      "name": "Aaranya Premium Globe Pro",
-      "id": "premium-globe-pro",
-      "code": "02",
-      "category": "terrariums",
-      "price": 11700,
-      "price_max": null,
-      "options": [
-        {
-          "label": "Without wooden lamp",
-          "price": 11700
-        },
-        {
-          "label": "With wooden LED lamp",
-          "price": 13000
-        }
-      ],
-      "price_on_request": false,
-      "summary": "Our largest globe terrarium, with an optional wooden LED light stand.",
-      "description": "A statement piece for living rooms and reception desks. A large glass globe holds a lush, layered landscape of live plants, moss and natural stones, presented on a handcrafted wooden base with an integrated LED spotlight.",
-      "size": "Large globe",
-      "details": [
-        "Premium glass globe",
-        "Live plants, moss and decorative stones",
-        "Wooden base with built-in warm LED light (optional)",
-        "Low maintenance"
-      ],
-      "images": [
-        "/images/products/premium-globe-pro-1.jpg",
-        "/images/products/premium-globe-pro-2.jpg"
-      ],
-      "best_seller": false,
-      "customisable": true,
-      "hidden": false
-    },
-    {
       "name": "Aaranya Premium Living Capsule",
       "id": "premium-living-capsule",
       "code": "06",
@@ -134,6 +99,41 @@
       "images": [
         "/images/products/premium-globe-plus-1.jpg",
         "/images/products/premium-globe-plus-2.jpg"
+      ],
+      "best_seller": false,
+      "customisable": true,
+      "hidden": false
+    },
+    {
+      "name": "Aaranya Premium Globe Pro",
+      "id": "premium-globe-pro",
+      "code": "02",
+      "category": "terrariums",
+      "price": 11700,
+      "price_max": null,
+      "options": [
+        {
+          "label": "Without wooden lamp",
+          "price": 11700
+        },
+        {
+          "label": "With wooden LED lamp",
+          "price": 13000
+        }
+      ],
+      "price_on_request": false,
+      "summary": "Our largest globe terrarium, with an optional wooden LED light stand.",
+      "description": "A statement piece for living rooms and reception desks. A large glass globe holds a lush, layered landscape of live plants, moss and natural stones, presented on a handcrafted wooden base with an integrated LED spotlight.",
+      "size": "Large globe",
+      "details": [
+        "Premium glass globe",
+        "Live plants, moss and decorative stones",
+        "Wooden base with built-in warm LED light (optional)",
+        "Low maintenance"
+      ],
+      "images": [
+        "/images/products/premium-globe-pro-1.jpg",
+        "/images/products/premium-globe-pro-2.jpg"
       ],
       "best_seller": false,
       "customisable": true,
