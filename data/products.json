@@ -3,36 +3,6 @@
     {
       "name": "Aaranya Regular Bottle Terrarium",
       "id": "bottle-terrarium",
-      "code": "20",
-      "category": "terrariums",
-      "price": 1200,
-      "price_max": 1200,
-      "options": [
-        {
-          "label": "With wooden LED lamp",
-          "price": 1200
-        }
-      ],
-      "price_on_request": false,
-      "summary": "Our best seller: a layered closed bottle terrarium, about 6 to 7 inches tall.",
-      "description": "A beautifully layered bottle terrarium that brings a fresh mini forest to your desk. Sand, pebbles, moss and live greenery sit in a clear glass bottle, and the optional wooden LED lamp adds a warm glow in the evening. A closed, self-sustaining ecosystem that needs very little care.",
-      "size": "About 6 to 7 inches tall",
-      "details": [
-        "Closed, self-sustaining terrarium",
-        "Live plants, moss and layered substrate",
-        "Optional wooden LED lamp stand",
-        "Great for gifting and desks"
-      ],
-      "images": [
-        "/images/products/bottle-terrarium-1.jpg"
-      ],
-      "best_seller": true,
-      "customisable": true,
-      "hidden": false
-    },
-    {
-      "name": "Aaranya Regular Bottle Terrarium",
-      "id": "bottle-terrarium",
       "code": "001",
       "category": "terrariums",
       "price": 750,
@@ -66,69 +36,64 @@
       "hidden": false
     },
     {
-      "name": "Aaranya Premium Living Capsule",
-      "id": "premium-living-capsule",
-      "code": "06",
+      "name": "Aaranya Regular Bottle Terrarium",
+      "id": "bottle-terrarium",
+      "code": "20",
       "category": "terrariums",
-      "price": 7800,
-      "price_max": null,
+      "price": 1200,
+      "price_max": 1200,
       "options": [
         {
-          "label": "Without lamp",
-          "price": 7800
-        },
-        {
-          "label": "With ring LED light",
-          "price": 9100
+          "label": "With wooden LED lamp",
+          "price": 1200
         }
       ],
       "price_on_request": false,
-      "summary": "A tall capsule terrarium for ferns and vertical-growing tropical plants.",
-      "description": "A sleek, elongated glass dome that gives taller plant varieties room to grow. Layered natural substrate, ferns and vertical-growing tropical plants create a forest-like display, and the adjustable ring LED light keeps it healthy and glowing.",
-      "size": "Height 18 in · Diameter 6.5 in · Base 7.5 × 7.5 in",
+      "summary": "Our best seller: a layered closed bottle terrarium, about 6 to 7 inches tall.",
+      "description": "A beautifully layered bottle terrarium that brings a fresh mini forest to your desk. Sand, pebbles, moss and live greenery sit in a clear glass bottle, and the optional wooden LED lamp adds a warm glow in the evening. A closed, self-sustaining ecosystem that needs very little care.",
+      "size": "About 6 to 7 inches tall",
       "details": [
-        "Tall capsule-shaped glass terrarium",
-        "Layered soil, sand and gravel",
-        "Ferns and vertical tropical plants",
-        "Adjustable ring LED light (optional)"
+        "Closed, self-sustaining terrarium",
+        "Live plants, moss and layered substrate",
+        "Optional wooden LED lamp stand",
+        "Great for gifting and desks"
       ],
       "images": [
-        "/images/products/premium-living-capsule-1.jpg"
+        "/images/products/bottle-terrarium-1.jpg"
       ],
-      "best_seller": false,
+      "best_seller": true,
       "customisable": true,
       "hidden": false
     },
     {
-      "name": "Aaranya Premium Globe Plus",
-      "id": "premium-globe-plus",
-      "code": "03",
+      "name": "Aaranya Globe Micro",
+      "id": "globe-micro",
+      "code": "19",
       "category": "terrariums",
-      "price": 7540,
+      "price": 1300,
       "price_max": null,
       "options": [
         {
           "label": "Without wooden lamp",
-          "price": 7540
+          "price": 1300
         },
         {
           "label": "With wooden LED lamp",
-          "price": 8450
+          "price": 1560
         }
       ],
       "price_on_request": false,
-      "summary": "A clear glass globe of ferns and foliage on a handcrafted wooden frame.",
-      "description": "A perfect fusion of craftsmanship and nature. This globe terrarium sits in a clear glass bowl on a handcrafted wooden base with an integrated arched LED spotlight. Sand, soil and natural stone support a curated collection of ferns, foliage and moss for a calm, forest-like scene under glass.",
-      "size": "Height 12 in · Diameter 9 in · Base 7.5 × 7.5 in",
+      "summary": "Our smallest globe: compact, charming and full of life.",
+      "description": "Compact, charming and full of life. The Micro globe terrarium features a rounded glass container nestled in a wooden stand, with an optional built-in LED light. A low-maintenance touch of greenery for small desks.",
+      "size": "",
       "details": [
-        "Premium glass bowl with wooden arch frame",
-        "Built-in overhead LED for warm light",
-        "Live plants, moss, stones and enriched soil",
-        "Low maintenance, made for indoors"
+        "Micro glass globe",
+        "Layered substrate and small tropical plants",
+        "Wooden LED stand (optional)"
       ],
       "images": [
-        "/images/products/premium-globe-plus-1.jpg",
-        "/images/products/premium-globe-plus-2.jpg"
+        "/images/products/globe-micro-1.jpg",
+        "/images/products/globe-micro-2.jpg"
       ],
       "best_seller": false,
       "customisable": true,
@@ -164,6 +129,41 @@
       "images": [
         "/images/products/premium-globe-pro-1.jpg",
         "/images/products/premium-globe-pro-2.jpg"
+      ],
+      "best_seller": false,
+      "customisable": true,
+      "hidden": false
+    },
+    {
+      "name": "Aaranya Premium Globe Mini",
+      "id": "premium-globe-mini",
+      "code": "05",
+      "category": "terrariums",
+      "price": 3250,
+      "price_max": null,
+      "options": [
+        {
+          "label": "Without wooden lamp",
+          "price": 3250
+        },
+        {
+          "label": "With wooden LED lamp",
+          "price": 3900
+        }
+      ],
+      "price_on_request": false,
+      "summary": "A compact premium globe with a wooden LED light stand.",
+      "description": "Elevate your indoor greenery with this globe terrarium and its vertical wooden LED light stand. A compact clear globe holds a careful blend of soil, pebbles and live plants: a calm, self-contained green world for desks and shelves.",
+      "size": "",
+      "details": [
+        "Clear glass globe",
+        "Decorative substrate layering",
+        "Live greenery and moss",
+        "Wooden stand with LED light (optional)"
+      ],
+      "images": [
+        "/images/products/premium-globe-mini-1.jpg",
+        "/images/products/premium-globe-mini-2.jpg"
       ],
       "best_seller": false,
       "customisable": true,
@@ -239,6 +239,41 @@
       "hidden": false
     },
     {
+      "name": "Aaranya Premium Globe Plus",
+      "id": "premium-globe-plus",
+      "code": "03",
+      "category": "terrariums",
+      "price": 7540,
+      "price_max": null,
+      "options": [
+        {
+          "label": "Without wooden lamp",
+          "price": 7540
+        },
+        {
+          "label": "With wooden LED lamp",
+          "price": 8450
+        }
+      ],
+      "price_on_request": false,
+      "summary": "A clear glass globe of ferns and foliage on a handcrafted wooden frame.",
+      "description": "A perfect fusion of craftsmanship and nature. This globe terrarium sits in a clear glass bowl on a handcrafted wooden base with an integrated arched LED spotlight. Sand, soil and natural stone support a curated collection of ferns, foliage and moss for a calm, forest-like scene under glass.",
+      "size": "Height 12 in · Diameter 9 in · Base 7.5 × 7.5 in",
+      "details": [
+        "Premium glass bowl with wooden arch frame",
+        "Built-in overhead LED for warm light",
+        "Live plants, moss, stones and enriched soil",
+        "Low maintenance, made for indoors"
+      ],
+      "images": [
+        "/images/products/premium-globe-plus-1.jpg",
+        "/images/products/premium-globe-plus-2.jpg"
+      ],
+      "best_seller": false,
+      "customisable": true,
+      "hidden": false
+    },
+    {
       "name": "Aaranya Premium Globe Small",
       "id": "premium-globe-small",
       "code": "04",
@@ -301,41 +336,6 @@
       "images": [
         "/images/products/dholak-1.jpg",
         "/images/products/dholak-2.jpg"
-      ],
-      "best_seller": false,
-      "customisable": true,
-      "hidden": false
-    },
-    {
-      "name": "Aaranya Premium Globe Mini",
-      "id": "premium-globe-mini",
-      "code": "05",
-      "category": "terrariums",
-      "price": 3250,
-      "price_max": null,
-      "options": [
-        {
-          "label": "Without wooden lamp",
-          "price": 3250
-        },
-        {
-          "label": "With wooden LED lamp",
-          "price": 3900
-        }
-      ],
-      "price_on_request": false,
-      "summary": "A compact premium globe with a wooden LED light stand.",
-      "description": "Elevate your indoor greenery with this globe terrarium and its vertical wooden LED light stand. A compact clear globe holds a careful blend of soil, pebbles and live plants: a calm, self-contained green world for desks and shelves.",
-      "size": "",
-      "details": [
-        "Clear glass globe",
-        "Decorative substrate layering",
-        "Live greenery and moss",
-        "Wooden stand with LED light (optional)"
-      ],
-      "images": [
-        "/images/products/premium-globe-mini-1.jpg",
-        "/images/products/premium-globe-mini-2.jpg"
       ],
       "best_seller": false,
       "customisable": true,
@@ -651,40 +651,6 @@
       "hidden": false
     },
     {
-      "name": "Aaranya Globe Micro",
-      "id": "globe-micro",
-      "code": "19",
-      "category": "terrariums",
-      "price": 1300,
-      "price_max": null,
-      "options": [
-        {
-          "label": "Without wooden lamp",
-          "price": 1300
-        },
-        {
-          "label": "With wooden LED lamp",
-          "price": 1560
-        }
-      ],
-      "price_on_request": false,
-      "summary": "Our smallest globe: compact, charming and full of life.",
-      "description": "Compact, charming and full of life. The Micro globe terrarium features a rounded glass container nestled in a wooden stand, with an optional built-in LED light. A low-maintenance touch of greenery for small desks.",
-      "size": "",
-      "details": [
-        "Micro glass globe",
-        "Layered substrate and small tropical plants",
-        "Wooden LED stand (optional)"
-      ],
-      "images": [
-        "/images/products/globe-micro-1.jpg",
-        "/images/products/globe-micro-2.jpg"
-      ],
-      "best_seller": false,
-      "customisable": true,
-      "hidden": false
-    },
-    {
       "name": "Aaranya Premium Rectangle",
       "id": "premium-rectangle",
       "code": "01",
@@ -727,6 +693,40 @@
         "/images/products/premium-rectangle-1.jpg",
         "/images/products/premium-rectangle-2.jpg",
         "/images/products/premium-rectangle-3.jpg"
+      ],
+      "best_seller": false,
+      "customisable": true,
+      "hidden": false
+    },
+    {
+      "name": "Aaranya Premium Living Capsule",
+      "id": "premium-living-capsule",
+      "code": "06",
+      "category": "terrariums",
+      "price": 7800,
+      "price_max": null,
+      "options": [
+        {
+          "label": "Without lamp",
+          "price": 7800
+        },
+        {
+          "label": "With ring LED light",
+          "price": 9100
+        }
+      ],
+      "price_on_request": false,
+      "summary": "A tall capsule terrarium for ferns and vertical-growing tropical plants.",
+      "description": "A sleek, elongated glass dome that gives taller plant varieties room to grow. Layered natural substrate, ferns and vertical-growing tropical plants create a forest-like display, and the adjustable ring LED light keeps it healthy and glowing.",
+      "size": "Height 18 in · Diameter 6.5 in · Base 7.5 × 7.5 in",
+      "details": [
+        "Tall capsule-shaped glass terrarium",
+        "Layered soil, sand and gravel",
+        "Ferns and vertical tropical plants",
+        "Adjustable ring LED light (optional)"
+      ],
+      "images": [
+        "/images/products/premium-living-capsule-1.jpg"
       ],
       "best_seller": false,
       "customisable": true,
