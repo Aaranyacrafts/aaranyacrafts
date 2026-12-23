@@ -5,13 +5,9 @@
       "id": "bottle-terrarium",
       "code": "20",
       "category": "terrariums",
-      "price": 750,
+      "price": 1200,
       "price_max": 1200,
       "options": [
-        {
-          "label": "Without wooden lamp",
-          "price": 750
-        },
         {
           "label": "With wooden LED lamp",
           "price": 1200
@@ -28,7 +24,6 @@
         "Great for gifting and desks"
       ],
       "images": [
-        "/images/products/bottle-terrarium-2.jpg",
         "/images/products/bottle-terrarium-1.jpg"
       ],
       "best_seller": true,
@@ -38,11 +33,15 @@
     {
       "name": "Aaranya Regular Bottle Terrarium",
       "id": "bottle-terrarium",
-      "code": "20",
+      "code": "001",
       "category": "terrariums",
-      "price": 1200,
+      "price": 750,
       "price_max": 1200,
       "options": [
+        {
+          "label": "Without wooden lamp",
+          "price": 750
+        },
         {
           "label": "With wooden LED lamp",
           "price": 1200
